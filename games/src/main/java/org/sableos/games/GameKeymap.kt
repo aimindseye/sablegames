@@ -75,7 +75,7 @@ internal data class GameKeyPress(
     val repeatCount: Int = 0,
 )
 
-internal enum class GameKind { Sudoku, Minesweeper, Game2048, Bricks, Snake, Blocks, Reversi, Solitaire, Mahjong, Words, Melons, GravelGears, Tartarus, Indian }
+internal enum class GameKind { Sudoku, Minesweeper, Game2048, Bricks, Snake, Blocks, Reversi, Solitaire, Mahjong, Words, Melons, GravelGears, Tartarus, GridRunner, Indian }
 
 internal object GameKeymap {
     fun command(
@@ -93,7 +93,7 @@ internal object GameKeymap {
             }
             if (press.keyCode in bound.controls.defaultKeys(profile)) return null
         }
-        if ((profile.letterMoves && game != GameKind.Words && game != GameKind.Tartarus || game == GameKind.GravelGears) && !press.alt) {
+        if ((profile.letterMoves && game != GameKind.Words && game != GameKind.Tartarus && game != GameKind.GridRunner || game == GameKind.GravelGears) && !press.alt) {
             // Gravel & Gears steers with I J K L on every phone, and a held key keeps steering.
             DeviceProfile.LETTER_MOVES[press.keyCode]?.let { return it }
         }
@@ -111,6 +111,7 @@ internal object GameKeymap {
             GameKind.Melons -> melons(press)
             GameKind.GravelGears -> gravelGears(press)
             GameKind.Tartarus -> tartarus(press)
+            GameKind.GridRunner -> gridRunner(press)
             GameKind.Indian -> indian(press)
         }
     }
@@ -271,6 +272,21 @@ internal object GameKeymap {
             press.keyCode == KeyEvent.KEYCODE_SPACE -> GameCommand.Select
             isPrimary(press.keyCode) -> GameCommand.Primary
             press.keyCode == KeyEvent.KEYCODE_DEL -> GameCommand.Pause
+            else -> common(press)
+        }
+
+    /**
+     * Grid Runner: Overdrive: A D (or Q E) change lanes, W S surge and brake, J K L route the reactor (Thrust, Shield,
+     * Jammer); those are rebindable in Controls and come first. This catches the rest: Space or Enter launches and rides
+     * again, 1 2 3 pick the reactor too, P pauses, N goes back to the garage. J K L never move here, even on the Titan 2.
+     */
+    private fun gridRunner(press: GameKeyPress): GameCommand? =
+        when {
+            press.char in '1'..'3' -> GameCommand.Digit(press.char!! - '0')
+            press.alt -> null
+            press.keyCode == KeyEvent.KEYCODE_SPACE -> GameCommand.Select
+            isPrimary(press.keyCode) -> GameCommand.Primary
+            press.keyCode == KeyEvent.KEYCODE_P -> GameCommand.Pause
             else -> common(press)
         }
 

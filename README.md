@@ -9,7 +9,7 @@
 
 Keyboard-first games for BlackBerry-style Android phones: the Zinwa Q25 and the Unihertz Titan 2, and any other phone with a hardware keyboard. They play from the keys and the trackpad, and also by touch. They were first written for [SableOS](https://github.com/aimindseye/zinwaq25-sableos) and live here so they install on stock firmware too, with no SableOS and no Sable launcher.
 
-**Latest release: [2.0.0](docs/releases/v2.0.0.md)**: seventeen apps, including the new Gravel & Gears and three new Bitter Melons worlds.
+**Latest release: [2.2.0](docs/releases/v2.2.0.md)**: twenty apps, including the new Grid Runner: Overdrive, a top-down highway runner on a neon grid.
 
 ## The apps
 
@@ -24,8 +24,9 @@ Each game is its own app, so you install only the ones you want.
 | Sable Scaffold | `io.github.aimindseye.sablegames.scaffold` | Climb the site, dodge rolling hazards, rescue Juno |
 | Bitter Melons | `io.github.aimindseye.sablegames.melons` | Fling angry melons from a slingshot and topple the AI Slop. Four worlds: 36 levels |
 | Gravel & Gears | `io.github.aimindseye.sablegames.gravelgears` | Nonstop downhill mountain biking: steer with the trackpad, keys or tilt, fire cards as moves, hit the gates, draft new cards. Day and Night Ride trails, three riders |
-| Tartarus Breach | `io.github.aimindseye.sablegames.tartarus` | First-person arena roguelite in the Underworld: fight down four Gates of Tartarus with four mythic artifacts, draft Olympian Boons between waves and seal each Gate by felling its Guardian. W A S D, J L and the trackpad (or touch) play it. New in the next release; its package name is not registered yet |
-| Sable Installer | `io.github.aimindseye.sablegames.installer` | Pick the games you want and it downloads, checks and installs them from the latest GitHub release. Needs Internet and "install unknown apps"; its package name is not registered yet |
+| Tartarus Breach | `io.github.aimindseye.sablegames.tartarus` | First-person arena roguelite in the Underworld: fight down four Gates of Tartarus with four mythic artifacts, draft Olympian Boons between waves and seal each Gate by felling its Guardian. W A S D, J L and the trackpad (or touch) play it |
+| Grid Runner: Overdrive | `io.github.aimindseye.sablegames.gridrunner` | Top-down highway runner on a neon grid: change lanes nonstop, route the reactor between Thrust, Shield and Jammer, shake off police cruisers and drones, and swap cars every third gate. A D steer, W S surge and brake, J K L power (or touch). New in 2.2.0; its package name needs registering |
+| Sable Installer | `io.github.aimindseye.sablegames.installer` | Pick the games you want and it downloads, checks and installs them from the latest GitHub release. Needs Internet and "install unknown apps" |
 | Sable Sudoku | `io.github.aimindseye.sablegames.sudoku` | Fill the 9 x 9 grid |
 | Sable Minesweeper | `io.github.aimindseye.sablegames.minesweeper` | Clear the field without hitting a mine |
 | Sable 2048 | `io.github.aimindseye.sablegames.game2048` | Slide tiles to merge them up to 2048 |
@@ -46,13 +47,13 @@ Each game is its own app, so you install only the ones you want.
 <img src="docs/images/snakesladders.png" alt="Sable Snakes & Ladders" width="120">
 </p>
 
-Each game reads which phone it runs on and fits its keys to it: the Q25's trackpad, or I J K L on the Titan 2, which has no arrows (see the [User Guide](docs/USER_GUIDE.md#your-phone)). Coming next: an installer that sets up the games you pick in one go.
+Each game reads which phone it runs on and fits its keys to it: the Q25's trackpad, or I J K L on the Titan 2, which has no arrows (see the [User Guide](docs/USER_GUIDE.md#your-phone)). The Sable Installer sets up the games you pick in one go.
 
 ## Install
 
 Download the APKs from [Releases](https://github.com/aimindseye/sablegames/releases) and open each one on the phone, or install them from a computer with `adb install <file>.apk`. Each release lists the SHA-256 of every APK in `SHA256SUMS.txt`.
 
-The games need Android 11 or later. They ask for no permissions (only the app-private one AndroidX adds for its own receivers): no internet, no storage, no location. The console reads only the folder you pick when you add Lua games.
+The games need Android 11 or later. They ask for no permissions (only the app-private one AndroidX adds for its own receivers): no internet, no storage, no location. The exceptions are the Sable Installer (Internet, installing apps and the network state, for its Wi-Fi only option) and Tartarus Breach and Grid Runner: Overdrive (vibration, which each can turn off). The console reads only the folder you pick when you add Lua games.
 
 ## Lua games are sandboxed
 
@@ -64,7 +65,7 @@ A console game is a folder with a `game.toml` and one `.lua` script (and up to 3
 - [Writing a Lua game: tutorial](docs/GAMES_CONSOLE_TUTORIAL.md), including what a game can and can't do to the phone.
 - [Games Console reference](docs/GAMES_CONSOLE.md): every call a game can make.
 - [Releasing](docs/RELEASING.md): signing on your computer, publishing, and the package names.
-- [Release notes](docs/releases/): what changed in each version, from [1.0.0](docs/releases/v1.0.0.md) to the latest, [2.0.0](docs/releases/v2.0.0.md).
+- [Release notes](docs/releases/): what changed in each version, from [1.0.0](docs/releases/v1.0.0.md) to the latest, [2.2.0](docs/releases/v2.2.0.md).
 - [Phone checks](docs/PHONE_CHECKS.md): the checks run by hand on a phone.
 
 ## Build
@@ -85,10 +86,10 @@ Release APKs build unsigned; releases are signed on the owner's computer with `t
 | Path | What's there |
 | --- | --- |
 | `games/` | One Gradle module, one product flavor per app. `src/main` is shared (including Bitter Melons' sprites in `res/drawable-nodpi`); `src/<flavor>` holds each app's icon, and `src/console` the Lua console and its games |
-| `docs/` | The guides, release notes, and Bitter Melons' level data (`docs/bitter-melons/levels.json`) |
+| `docs/` | The guides, release notes, Bitter Melons' level data (`docs/bitter-melons/levels.json`), and each bigger game's data and design notes (`docs/tartarus-breach`, `docs/gravel-gears`, `docs/grid-runner`) |
 | `design/` | The Sable look: colours, type, list keys and the shared components |
 | `.github/workflows/` | Build and test, security scans and SonarQube Cloud |
-| `tools/` | `build-release.sh` (signed release on your computer), `check-apks.sh`, `screenshots.sh` (captures every game from a phone over adb for the docs), and `melons/cut_sprites.py` (cuts Bitter Melons' sprites from the art sheets), `tartarus/` (`cut_sprites.py` converts Tartarus Breach's art, `gen_data.py` turns its JSON into `TartarusData.kt`), and `gravelgears/` (`cut_sprites.py` cuts Gravel & Gears' art, `gen_data.py` turns its card and stage JSON into `GravelGearsData.kt`) |
+| `tools/` | `build-release.sh` (signed release on your computer), `check-apks.sh`, `screenshots.sh` (captures every game from a phone over adb for the docs), and `melons/cut_sprites.py` (cuts Bitter Melons' sprites from the art sheets), `tartarus/` (`cut_sprites.py` converts Tartarus Breach's art, `gen_data.py` turns its JSON into `TartarusData.kt`), and `gravelgears/` (`cut_sprites.py` cuts Gravel & Gears' art, `gen_data.py` turns its card and stage JSON into `GravelGearsData.kt`), and `gridrunner/gen_data.py` (turns Grid Runner's tuning JSON into `GridRunnerData.kt`) |
 
 ## Licence
 

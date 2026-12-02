@@ -35,6 +35,7 @@ internal object InstallerCatalog {
             InstallerApp("bricks", "Sable Bricks", "Break the wall with the ball"),
             InstallerApp("game2048", "Sable 2048", "Slide tiles to merge them up to 2048"),
             InstallerApp("minesweeper", "Sable Minesweeper", "Clear the field without hitting a mine"),
+            InstallerApp("gridrunner", "Grid Runner: Overdrive", "Top-down neon highway racer: weave, Shield, Jam, hit the gates"),
             InstallerApp("tartarus", "Tartarus Breach", "First-person arena roguelite in the Underworld"),
             InstallerApp("gravelgears", "Gravel & Gears", "Nonstop downhill mountain biking"),
             InstallerApp("melons", "Bitter Melons", "Fling melons from a slingshot: four worlds, 36 levels"),
@@ -50,7 +51,7 @@ internal object InstallerCatalog {
             InstallerGroup("Card games", listOf("cards", "solitaire")),
             InstallerGroup("Lua games", listOf("console")),
             InstallerGroup("Retro", listOf("snake", "blocks", "bricks", "game2048", "minesweeper")),
-            InstallerGroup("Action and adventure", listOf("tartarus", "gravelgears", "melons", "scaffold")),
+            InstallerGroup("Action and adventure", listOf("tartarus", "gridrunner", "gravelgears", "melons", "scaffold")),
             InstallerGroup("Puzzle and word", listOf("sudoku", "words")),
             InstallerGroup("This app", listOf("installer")),
         )

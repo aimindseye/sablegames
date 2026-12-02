@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <!-- Sculpted twin-pod armored stealth chassis -->
+    <path android:pathData="M36,6 C43,10 53,22 61,38 C63,46 60,56 54,60 L44,52 L36,58 L28,52 L18,60 C12,56 9,46 11,38 C19,22 29,10 36,6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="10" android:startY="34" android:endX="62" android:endY="34" android:type="linear">
+                <item android:offset="0.0" android:color="#10121E"/>
+                <item android:offset="0.35" android:color="#2A2E47"/>
+                <item android:offset="0.50" android:color="#3D4366"/>
+                <item android:offset="0.65" android:color="#2A2E47"/>
+                <item android:offset="1.0" android:color="#10121E"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crimson armored wing plates -->
+    <path android:pathData="M36,12 L52,40 L45,44 L36,28 L27,44 L20,40 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="36" android:startY="12" android:endX="36" android:endY="44" android:type="linear">
+                <item android:offset="0.0" android:color="#FF4D6D"/>
+                <item android:offset="1.0" android:color="#B91C1C"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing optical sensor core -->
+    <path android:fillColor="#0B0D17" android:pathData="M29,28 C33,24 39,24 43,28 C44,34 41,40 36,42 C31,40 28,34 29,28 Z" />
+    <path android:fillColor="#FF758F" android:pathData="M32,31 C34,29 38,29 40,31 C40,35 38,38 36,39 C34,38 32,35 32,31 Z" />
+
+    <!-- Twin glowing thruster nozzles -->
+    <path android:fillColor="#FF4D6D" android:pathData="M16,52 L25,52 L23,62 L18,62 Z" />
+    <path android:fillColor="#FF4D6D" android:pathData="M47,52 L56,52 L54,62 L49,62 Z" />
+</vector>

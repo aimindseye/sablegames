@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="84dp"
+    android:height="132dp"
+    android:viewportWidth="84"
+    android:viewportHeight="132">
+
+    <!-- Sculpted swept stealth hull -->
+    <path android:pathData="M42,3 C49,6 56,16 61,28 C68,46 75,74 75,98 C75,110 68,120 60,124 L42,116 L24,124 C16,120 9,110 9,98 C9,74 16,46 23,28 C28,16 35,6 42,3 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="10" android:startY="64" android:endX="74" android:endY="64" android:type="linear">
+                <item android:offset="0.0" android:color="#120B24"/>
+                <item android:offset="0.30" android:color="#281C4D"/>
+                <item android:offset="0.50" android:color="#3D2B73"/>
+                <item android:offset="0.70" android:color="#281C4D"/>
+                <item android:offset="1.0" android:color="#120B24"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Curved magenta plasma leading edges -->
+    <path android:pathData="M22,30 C16,48 11,72 10,96 L17,96 C18,74 22,52 27,36 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="22" android:startY="30" android:endX="12" android:endY="96" android:type="linear">
+                <item android:offset="0.0" android:color="#FF66B2"/>
+                <item android:offset="1.0" android:color="#C9184A"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M62,30 C68,48 73,72 74,96 L67,96 C66,74 62,52 57,36 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="62" android:startY="30" android:endX="72" android:endY="96" android:type="linear">
+                <item android:offset="0.0" android:color="#FF66B2"/>
+                <item android:offset="1.0" android:color="#C9184A"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sleek nose headlights (TOP) -->
+    <path android:fillColor="#FCE7F3" android:pathData="M31,14 C34,10 37,8 39,8 L38,16 L30,21 Z" />
+    <path android:fillColor="#FCE7F3" android:pathData="M53,14 C50,10 47,8 45,8 L46,16 L54,21 Z" />
+
+    <!-- Glossy teardrop stealth canopy -->
+    <path android:pathData="M42,24 C49,30 54,48 52,72 C50,86 46,96 42,102 C38,96 34,86 32,72 C30,48 35,30 42,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="31" android:startY="30" android:endX="53" android:endY="96" android:type="linear">
+                <item android:offset="0.0" android:color="#4A1D6E"/>
+                <item android:offset="0.5" android:color="#0E081F"/>
+                <item android:offset="1.0" android:color="#2E1047"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Glowing violet spine -->
+    <path android:fillColor="#E0AAFF" android:pathData="M39,34 C41,32 43,32 45,34 L44,88 L40,88 Z" />
+
+    <!-- Twin rear magenta thrusters (BOTTOM) -->
+    <path android:fillColor="#FF2A85" android:pathData="M21,114 L35,112 L33,121 L19,123 Z" />
+    <path android:fillColor="#FF2A85" android:pathData="M63,114 L49,112 L51,121 L65,123 Z" />
+</vector>
