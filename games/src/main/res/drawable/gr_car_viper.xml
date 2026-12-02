@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="84dp"
+    android:height="132dp"
+    android:viewportWidth="84"
+    android:viewportHeight="132">
+
+    <!-- Sculpted supercar body with pinched waist & wide rear haunches -->
+    <path android:pathData="M24,6 C33,1 51,1 60,6 C69,12 74,25 71,44 C69,56 68,68 71,82 C75,98 73,114 64,121 C54,126 30,126 20,121 C11,114 9,98 13,82 C16,68 15,56 13,44 C10,25 15,12 24,6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="10" android:startY="64" android:endX="74" android:endY="64" android:type="linear">
+                <item android:offset="0.0" android:color="#8CE8FF"/>
+                <item android:offset="0.22" android:color="#ECFBFF"/>
+                <item android:offset="0.50" android:color="#FFFFFF"/>
+                <item android:offset="0.78" android:color="#ECFBFF"/>
+                <item android:offset="1.0" android:color="#74DDFC"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sculpted curved cyan front fender scoops -->
+    <path android:pathData="M13,24 C15,12 21,7 30,6 L26,22 C21,29 19,41 19,52 L12,46 C11,38 11,30 13,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="12" android:startY="6" android:endX="28" android:endY="52" android:type="linear">
+                <item android:offset="0.0" android:color="#4DF3FF"/>
+                <item android:offset="1.0" android:color="#00B8D4"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M71,24 C69,12 63,7 54,6 L58,22 C63,29 65,41 65,52 L72,46 C73,38 73,30 71,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="72" android:startY="6" android:endX="56" android:endY="52" android:type="linear">
+                <item android:offset="0.0" android:color="#4DF3FF"/>
+                <item android:offset="1.0" android:color="#00B8D4"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Hood contour crease lines -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#B8EEFF"
+        android:strokeWidth="1.5"
+        android:pathData="M31,10 C30,18 29,24 27,28 M53,10 C54,18 55,24 57,28" />
+
+    <!-- Curved front headlights -->
+    <path android:fillColor="#FFFFFF" android:pathData="M19,8 C23,6 28,5 32,6 L30,11 C26,10 21,11 18,13 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M65,8 C61,6 56,5 52,6 L54,11 C58,10 63,11 66,13 Z" />
+
+    <!-- Glossy curved wraparound windshield -->
+    <path android:pathData="M23,32 C32,22 52,22 61,32 L56,47 C48,42 36,42 28,47 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="23" android:startY="24" android:endX="61" android:endY="47" android:type="linear">
+                <item android:offset="0.0" android:color="#0F4C5C"/>
+                <item android:offset="0.45" android:color="#061D29"/>
+                <item android:offset="1.0" android:color="#0B3445"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#33A8F9FF" android:pathData="M32,26 L41,25 L34,43 L28,44 Z" />
+
+    <!-- Sculpted side windows -->
+    <path android:fillColor="#072230" android:pathData="M21,39 L27,48 L26,78 L19,70 C18,58 19,48 21,39 Z" />
+    <path android:fillColor="#072230" android:pathData="M63,39 L57,48 L58,78 L65,70 C66,58 65,48 63,39 Z" />
+
+    <!-- Smooth domed white roof -->
+    <path android:pathData="M29,46 C36,43 48,43 55,46 L53,76 C47,78 37,78 31,76 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="29" android:startY="60" android:endX="55" android:endY="60" android:type="linear">
+                <item android:offset="0.0" android:color="#C9F3FF"/>
+                <item android:offset="0.5" android:color="#FFFFFF"/>
+                <item android:offset="1.0" android:color="#C9F3FF"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing cyan rear deck window -->
+    <path android:fillColor="#072536" android:pathData="M28,80 L56,80 L60,102 C50,108 34,108 24,102 Z" />
+    <path android:pathData="M31,83 L53,83 L56,99 C48,104 36,104 28,99 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="42" android:startY="83" android:endX="42" android:endY="104" android:type="linear">
+                <item android:offset="0.0" android:color="#52F7FF"/>
+                <item android:offset="1.0" android:color="#00B4D8"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Rear neon taillight / diffuser -->
+    <path android:fillColor="#00E5FF" android:pathData="M18,117 C29,123 55,123 66,117 L64,122 C53,127 31,127 20,122 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M25,119 C34,122 50,122 59,119 L58,121 C49,124 35,124 26,121 Z" />
+</vector>

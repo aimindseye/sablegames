@@ -57,7 +57,7 @@ class InstallerTest {
     fun theCatalogCoversEveryAppOnce() {
         val ids = InstallerCatalog.apps.map { it.id }
         assertEquals(ids.size, ids.toSet().size)
-        assertEquals(19, ids.size)
+        assertEquals(20, ids.size)
         // Every game is in exactly one group.
         assertEquals(ids.sorted(), InstallerCatalog.groups.flatMap { it.ids }.sorted())
         assertTrue(InstallerCatalog.apps.all { it.packageName == "io.github.aimindseye.sablegames.${it.id}" })

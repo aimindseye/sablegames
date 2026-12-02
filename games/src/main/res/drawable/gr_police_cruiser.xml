@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="80dp"
+    android:height="130dp"
+    android:viewportWidth="80"
+    android:viewportHeight="130">
+
+    <!-- Sculpted curved interceptor chassis -->
+    <path android:pathData="M20,7 C30,2 50,2 60,7 C68,13 72,26 70,54 C70,76 72,96 66,112 C60,120 50,123 40,123 C30,123 20,120 14,112 C8,96 10,76 10,54 C8,26 12,13 20,7 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="10" android:startY="64" android:endX="70" android:endY="64" android:type="linear">
+                <item android:offset="0.0" android:color="#090D16"/>
+                <item android:offset="0.28" android:color="#1E2638"/>
+                <item android:offset="0.50" android:color="#2E3952"/>
+                <item android:offset="0.72" android:color="#1E2638"/>
+                <item android:offset="1.0" android:color="#090D16"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Front bullbar & bright white interceptor headlights (TOP) -->
+    <path android:fillColor="#64748B" android:pathData="M24,3 L56,3 L54,7 L26,7 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M16,9 C21,7 26,6 30,7 L29,13 L15,15 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M64,9 C59,7 54,6 50,7 L51,13 L65,15 Z" />
+
+    <!-- Curved dark windshield -->
+    <path android:pathData="M21,30 C30,22 50,22 59,30 L55,44 C47,41 33,41 25,44 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="21" android:startY="24" android:endX="59" android:endY="44" android:type="linear">
+                <item android:offset="0.0" android:color="#1B283D"/>
+                <item android:offset="0.5" android:color="#070A12"/>
+                <item android:offset="1.0" android:color="#182235"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glossy white police roof & side door panels -->
+    <path android:pathData="M22,44 C31,42 49,42 58,44 L56,84 C48,86 32,86 24,84 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="22" android:startY="64" android:endX="58" android:endY="64" android:type="linear">
+                <item android:offset="0.0" android:color="#CBD5E1"/>
+                <item android:offset="0.5" android:color="#FFFFFF"/>
+                <item android:offset="1.0" android:color="#CBD5E1"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Rear window -->
+    <path android:fillColor="#080C14" android:pathData="M24,84 L56,84 L59,100 C49,103 31,103 21,100 Z" />
+
+    <!-- High-visibility roof siren lightbar (Red / White / Blue) -->
+    <path android:fillColor="#FF1E42" android:pathData="M20,52 L35,52 L35,61 L20,61 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M35,52 L45,52 L45,61 L35,61 Z" />
+    <path android:fillColor="#00A8FF" android:pathData="M45,52 L60,52 L60,61 L45,61 Z" />
+
+    <!-- Rear red taillights (BOTTOM) -->
+    <path android:fillColor="#FF2A55" android:pathData="M15,112 L30,115 L29,120 L15,117 Z" />
+    <path android:fillColor="#FF2A55" android:pathData="M65,112 L50,115 L51,120 L65,117 Z" />
+</vector>

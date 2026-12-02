@@ -445,6 +445,76 @@ internal object GameCatalog {
             timed = true,
         )
 
+    val gridRunner =
+        GameSpec(
+            id = "gridrunner",
+            title = "Grid Runner: Overdrive",
+            tagline = "Weave the grid nonstop, route reactor power, hit the gates.",
+            palette = GamePalette(Color(0xFF080D1F), Color(0xFF060A15), Color(0xFF00E5FF)),
+            howTo =
+                listOf(
+                    HowToPage(
+                        "Ride the grid",
+                        listOf(
+                            "Your car races up a four-lane highway on its own. A and D (or Q and E, the trackpad, or a tap on either side of the road) move it one lane.",
+                            "Hold W to surge and S to brake. Passing close to a car without touching it is a near miss: +150 credits.",
+                            "Hitting a car, a police cruiser or a drone ends the run, unless your Shield takes the hit.",
+                            "Credits are banked when a run ends. Your farthest run is your best.",
+                        ),
+                    ),
+                    HowToPage(
+                        "The reactor",
+                        listOf(
+                            "J is Thrust: faster, and near misses pay 2 times (3 times in the Hyperion-V). It drains energy and drops back to Shield when empty.",
+                            "K is Shield: it takes a hit for 30 energy. Ram a police cruiser for +350 or a drone for +300.",
+                            "L is the Jammer: a pulse for 20 energy that stuns every cruiser (+250) and drone (+200). The reactor stays on Jammer, with no Shield, until you press J or K.",
+                            "Energy refills on its own whenever you are not thrusting. Tap a button on the bottom bar to pick it by touch.",
+                        ),
+                    ),
+                    HowToPage(
+                        "Gates and stages",
+                        listOf(
+                            "Gates span the road. A split gate gives the left two lanes one prize and the right two another: energy, a full Shield, double credits for 12 seconds or an EMP that clears the pursuers.",
+                            "A bonus gate lights one lane: be in it for the credits.",
+                            "Every third gate is the next stage, with a new car: the Viper-01, the Aegis-X (cheaper Shield), the Spectre-9 (the Jammer makes it a ghost for a moment) and the Hyperion-V.",
+                            "Stage 4, the Overdrive Grid, never ends and keeps getting faster.",
+                        ),
+                    ),
+                    HowToPage(
+                        "Pursuers",
+                        listOf(
+                            "Police cruisers come up behind you, tailgate and flash INTERCEPT before they lunge. Step aside (+100), Shield-ram them, Jam them, or Thrust until they drop off the screen (+150).",
+                            "Drones lock onto your lane and lunge from behind. Shield or Jam them.",
+                            "Vans blink before they change lane. Trucks are slow and long.",
+                        ),
+                    ),
+                ),
+            controls =
+                listOf(
+                    GameControls(
+                        "gridrunner",
+                        listOf(
+                            ControlAction("left", "Lane left", LEFT, always(K_A, KeyEvent.KEYCODE_Q)),
+                            ControlAction("right", "Lane right", RIGHT, always(K_D, KeyEvent.KEYCODE_E)),
+                            ControlAction("surge", "Surge", UP, always(K_W)),
+                            ControlAction("brake", "Brake", DOWN, always(K_S)),
+                            action("thrust", "Thrust", GameCommand.Digit(1), K_J),
+                            action("shield", "Shield", GameCommand.Digit(2), K_K),
+                            action("jammer", "Jammer", GameCommand.Digit(3), K_L),
+                            pause,
+                            newGame,
+                        ),
+                        listOf(
+                            FixedKey("Steer, surge") { if (it.letterMoves) "Tap a side of the road" else "Trackpad, arrows" },
+                            FixedKey("Launch, ride again") { if (it.letterMoves) "Enter, Space" else "Enter, Space, trackpad click" },
+                            menuKey,
+                        ),
+                    ),
+                ),
+            option = GameOption("Vibration", listOf("On", "Off"), 0),
+            timed = true,
+        )
+
     val game2048 =
         GameSpec(
             id = "2048",
@@ -753,6 +823,7 @@ internal object GameCatalog {
             GameKind.Melons -> melons
             GameKind.GravelGears -> gravelGears
             GameKind.Tartarus -> tartarus
+            GameKind.GridRunner -> gridRunner
             GameKind.Indian -> null
         }?.controls?.firstOrNull()
 
@@ -774,6 +845,7 @@ internal object GameCatalog {
             melons,
             gravelGears,
             tartarus,
+            gridRunner,
         )
 }
 

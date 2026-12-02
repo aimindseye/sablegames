@@ -6,7 +6,7 @@ How to install and play Sable Games on a keyboard phone such as the Zinwa Q25. W
 
 Download the APKs you want from [Releases](https://github.com/aimindseye/sablegames/releases). On the phone, open each one and allow your file manager or browser to install apps when Android asks. From a computer, `adb install sable-sudoku-1.0.0.apk` does the same. `SHA256SUMS.txt` on the release page lists each file's SHA-256, so you can check a download with `sha256sum -c SHA256SUMS.txt`.
 
-The games need Android 11 or later and ask for no permissions. Each one is a separate app, so remove one from Settings > Apps like any other.
+The games need Android 11 or later and ask for no permissions, except vibration in Tartarus Breach and Grid Runner: Overdrive (each can turn it off) and what the Sable Installer needs to download and install. Each one is a separate app, so remove one from Settings > Apps like any other.
 
 ## Keys in every game
 
@@ -54,6 +54,7 @@ Every game plays from the keyboard or the trackpad (which sends arrow keys), and
 | Scaffold | Climb the building site to rescue Juno, jumping the pipes and rivets Clunk rolls down; three hearts, four levels | A left, K right, T up, V down, Space jumps (arrows and the trackpad too, where the phone has them); P pauses; keys can be changed |
 | Bitter Melons | Fling melons from the slingshot and break every piece of AI Slop; see [below](#bitter-melons) | Up/down aim; left/right set the power; Space fires, and again in the air for a Seed Burst; V looks ahead; R restarts the level; P pauses |
 | Tartarus Breach | First-person arena roguelite: fight down four Gates of Tartarus; see [below](#tartarus-breach) | W A S D move, J L or the trackpad turn, K spins 180°, Space fires, Q U E R pick an artifact, Shift dashes, 1 2 3 or A S D pick a boon, P pauses |
+| Grid Runner: Overdrive | Weave a four-lane neon highway nonstop, routing the reactor between Thrust, Shield and Jammer; see [below](#grid-runner-overdrive) | A D (or Q E, the trackpad, a tap) change lanes; hold W to surge, S to brake; J Thrust, K Shield, L Jammer (or 1 2 3); Enter or Space launches; N back to the garage; P pauses; keys can be changed |
 | Gravel & Gears | Ride a mountain bike down a trail nonstop, firing cards as moves; see [below](#gravel--gears) | Trackpad, arrows, I J K L or tilt steer; up pedals, down brakes; A S D F fire a card; Space hops; R redraws; T turns tilt on or off; P pauses |
 
 <p>
@@ -123,6 +124,19 @@ A nonstop downhill ride. The bike rolls on its own, you steer it across the trai
 - **Night Ride.** Unlocked at gate 18 of the day trail. You only see a cone ahead of the rider, the gates stay lit, and every score counts 1.5 times.
 - **Between gates.** Clearing a stage shows a panel with Continue. A crash shows Retry from the last gate you cleared (Enter or R), or a new run (N). Each start has a short Ready count so you can get your hands set.
 - **Keys.** The four card keys, Redraw, Take back and Pause can be changed in Controls. R redraws your hand (you start with 1 Redraw, up to 2); U takes the last card back, three times a ride. On the Q25 the trackpad cycles the cards (left, right) and looks ahead (up, down). Touch works too: tap a card to pick it and tap again to ride.
+
+## Grid Runner: Overdrive
+
+Your car races up a four-lane neon highway on its own; you keep it alive and earn credits. Before each run, the garage lets you pick one of five paints (left and right, or tap a swatch); Enter, Space or Launch starts. The top of the screen shows the distance, stage, district, credits and speed, and the deck along the bottom shows the reactor.
+
+- **Steering.** A and D (or Q and E, the trackpad, or a tap on either side of the road) move one lane. Hold W to surge and S to brake. On the Titan 2, J K L are the reactor keys, not moves.
+- **Near misses.** Pass right next to a car without touching it for +150 credits. A hit ends the run, unless the Shield takes it.
+- **The reactor.** J (or 1) is Thrust: faster, and near misses pay double (triple in the Hyperion-V); it drains energy and drops back to Shield when empty. K (or 2) is Shield: it takes a hit for 30 energy, and ramming a police cruiser (+350) or a drone (+300) pays. L (or 3) is the Jammer: a pulse for 20 energy that stuns every cruiser (+250) and drone (+200), and leaves you on Jammer, with no Shield, until J or K. Energy refills whenever you are not thrusting. Tap a deck button to pick by touch.
+- **Gates.** A split gate gives the left two lanes one prize and the right two another: energy, a full Shield, double credits for 12 seconds or an EMP that clears the pursuers. A bonus gate lights one lane; be in it for the credits. Every gate changes the district.
+- **Stages and cars.** Every third gate starts the next stage in a new car: the Viper-01 in the Neon Suburbs, the Aegis-X (half-cost Shield) on the Industrial Viaduct, the Spectre-9 (the Jammer makes it a ghost for a moment) in the Corporate Core, and the Hyperion-V on the Overdrive Grid, which never ends and keeps getting faster.
+- **Pursuers.** From 1.7 km, police cruisers come up behind you, tailgate and flash INTERCEPT before they lunge: step aside (+100), Shield-ram, jam them, or thrust until they drop off the screen (+150). From 7.2 km, drones lock onto your lane and lunge. Vans blink before they change lane; trucks are slow and long.
+- **After a crash.** The panel shows the distance and credits. Enter, Space or a tap rides again; N goes back to the garage. Credits are added to your wallet and your best distance is kept.
+- **Vibration.** On by default; turn it off from the title menu.
 
 ## Sable Card Games
 

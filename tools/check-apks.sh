@@ -2,7 +2,7 @@
 # Checks each release APK under DIR (games/build/outputs/apk): one per app, with the app's
 # io.github.aimindseye.sablegames.* package name, and no Android permissions requested (the installer
 # alone may ask for INTERNET, REQUEST_INSTALL_PACKAGES and ACCESS_NETWORK_STATE, to download and install the games, and
-# Tartarus Breach for VIBRATE).
+# Tartarus Breach and Grid Runner for VIBRATE).
 # With --signed (tools/build-release.sh), every APK must also be signed with the registered key: the
 # owner's TenSeven Launcher key, whose certificate is registered in the Android Developer Console.
 # SABLEGAMES_EXPECTED_CERT overrides the expected certificate SHA-256.
@@ -18,7 +18,7 @@ aapt2="$(find "$sdk/build-tools" -maxdepth 2 -name aapt2 -type f 2>/dev/null | L
 
 # Each flavor's package is io.github.aimindseye.sablegames.<flavor>. Plain arrays only: macOS ships
 # bash 3.2, which has no associative arrays and no mapfile.
-flavors=(console sudoku minesweeper game2048 bricks snake blocks reversi solitaire mahjong words cards snakesladders ludo scaffold melons gravelgears tartarus installer)
+flavors=(console sudoku minesweeper game2048 bricks snake blocks reversi solitaire mahjong words cards snakesladders ludo scaffold melons gravelgears tartarus gridrunner installer)
 apksigner="$(dirname "$aapt2")/apksigner"
 certs=()
 fail=0
@@ -37,7 +37,7 @@ for flavor in "${flavors[@]}"; do
     # AndroidX adds <package>.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION, the app's own signature
     # permission for its private receivers; it grants nothing. Any other permission is a failure.
     others="$(grep "^uses-permission" <<< "$badging" | grep -v "name='$want.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'" || true)"
-    if [[ "$flavor" == tartarus ]]; then
+    if [[ "$flavor" == tartarus || "$flavor" == gridrunner ]]; then
         others="$(grep -v -e "name='android.permission.VIBRATE'" <<< "$others" || true)"
     fi
     if [[ "$flavor" == installer ]]; then

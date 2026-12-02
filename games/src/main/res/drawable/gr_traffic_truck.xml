@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="80dp"
+    android:height="164dp"
+    android:viewportWidth="80"
+    android:viewportHeight="164">
+
+    <!-- Curved armored tractor cab (TOP) -->
+    <path android:pathData="M18,6 C28,3 52,3 62,6 C68,10 70,22 68,38 L12,38 C10,22 12,10 18,6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="12" android:startY="20" android:endX="68" android:endY="20" android:type="linear">
+                <item android:offset="0.0" android:color="#1E263B"/>
+                <item android:offset="0.5" android:color="#495678"/>
+                <item android:offset="1.0" android:color="#1E263B"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#0B0F1C" android:pathData="M18,16 C28,12 52,12 62,16 L60,27 L20,27 Z" />
+    <path android:fillColor="#FFF3C4" android:pathData="M16,6 L30,5 L29,11 L15,12 Z" />
+    <path android:fillColor="#FFF3C4" android:pathData="M64,6 L50,5 L51,11 L65,12 Z" />
+
+    <!-- 3D Cylindrical-Shaded Heavy Cargo Container -->
+    <path android:pathData="M12,40 C24,38 56,38 68,40 L70,152 C58,156 22,156 10,152 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="10" android:startY="96" android:endX="70" android:endY="96" android:type="linear">
+                <item android:offset="0.0" android:color="#161B2B"/>
+                <item android:offset="0.22" android:color="#2C354F"/>
+                <item android:offset="0.50" android:color="#3D486B"/>
+                <item android:offset="0.78" android:color="#2C354F"/>
+                <item android:offset="1.0" android:color="#161B2B"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Structural cargo ribs & amber hazard markers -->
+    <path android:fillColor="#111624" android:pathData="M14,68 L66,68 L66,73 L14,73 Z" />
+    <path android:fillColor="#111624" android:pathData="M14,102 L66,102 L66,107 L14,107 Z" />
+    <path android:fillColor="#111624" android:pathData="M14,134 L66,134 L66,139 L14,139 Z" />
+    <path android:fillColor="#FFB703" android:pathData="M12,44 L16,44 L16,56 L12,56 Z" />
+    <path android:fillColor="#FFB703" android:pathData="M64,44 L68,44 L68,56 L64,56 Z" />
+
+    <!-- Rear red brake lights (BOTTOM) -->
+    <path android:fillColor="#FF3B30" android:pathData="M13,150 L30,151 L30,157 L13,156 Z" />
+    <path android:fillColor="#FF3B30" android:pathData="M67,150 L50,151 L50,157 L67,156 Z" />
+</vector>

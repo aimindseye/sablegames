@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="76dp"
+    android:height="128dp"
+    android:viewportWidth="76"
+    android:viewportHeight="128">
+
+    <path android:pathData="M16,8 C26,4 50,4 60,8 C66,14 68,26 67,104 C66,114 60,120 52,122 L24,122 C16,120 10,114 9,104 C8,26 10,14 16,8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="8" android:startY="64" android:endX="68" android:endY="64" android:type="linear">
+                <item android:offset="0.0" android:color="#1A1533"/>
+                <item android:offset="0.25" android:color="#332B5E"/>
+                <item android:offset="0.50" android:color="#493E80"/>
+                <item android:offset="0.75" android:color="#332B5E"/>
+                <item android:offset="1.0" android:color="#1A1533"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Front headlights (TOP) -->
+    <path android:fillColor="#FFF3C4" android:pathData="M15,9 L28,7 L27,13 L14,14 Z" />
+    <path android:fillColor="#FFF3C4" android:pathData="M61,9 L48,7 L49,13 L62,14 Z" />
+
+    <!-- Curved windshield -->
+    <path android:fillColor="#0D0A1C" android:pathData="M18,22 C28,17 48,17 58,22 L55,36 L21,36 Z" />
+
+    <!-- Raised contoured van roof + violet beacon strip -->
+    <path android:pathData="M20,38 L56,38 L55,104 L21,104 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="20" android:startY="70" android:endX="56" android:endY="70" android:type="linear">
+                <item android:offset="0.0" android:color="#2E2654"/>
+                <item android:offset="0.5" android:color="#52468F"/>
+                <item android:offset="1.0" android:color="#2E2654"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#E0AAFF" android:pathData="M26,48 L50,48 L50,53 L26,53 Z" />
+
+    <!-- Rear red taillights (BOTTOM) -->
+    <path android:fillColor="#FF4D4D" android:pathData="M14,114 L29,115 L29,121 L14,120 Z" />
+    <path android:fillColor="#FF4D4D" android:pathData="M62,114 L47,115 L47,121 L62,120 Z" />
+</vector>

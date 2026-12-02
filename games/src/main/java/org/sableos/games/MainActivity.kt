@@ -97,6 +97,10 @@ class MainActivity : ComponentActivity() {
                             GameShell(GameCatalog.tartarus) { TartarusScreen() }
                         }
 
+                        "gridrunner" -> {
+                            GameShell(GameCatalog.gridRunner) { GridRunnerScreen() }
+                        }
+
                         "installer" -> {
                             InstallerScreen()
                         }

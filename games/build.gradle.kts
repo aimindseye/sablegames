@@ -141,6 +141,13 @@ android {
             resValue("string", "app_name", "Tartarus Breach")
             buildConfigField("String", "SABLE_GAME", "\"tartarus\"")
         }
+        // Grid Runner: Overdrive, a top-down neon highway racer for keyboard phones (its package name is new).
+        create("gridrunner") {
+            dimension = "game"
+            applicationId = "io.github.aimindseye.sablegames.gridrunner"
+            resValue("string", "app_name", "Grid Runner")
+            buildConfigField("String", "SABLE_GAME", "\"gridrunner\"")
+        }
         // Sable Installer: picks the games to install and fetches each one's signed APK from the latest GitHub release.
         create("installer") {
             dimension = "game"

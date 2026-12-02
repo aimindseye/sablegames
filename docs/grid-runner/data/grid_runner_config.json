@@ -1,0 +1,262 @@
+{
+  "reactor": {
+    "maxEnergy": 100.0,
+    "passiveRegenPerSec": 11.0,
+    "thrustDrainPerSec": 9.0,
+    "shieldHitCost": 30.0,
+    "jammerPulseCost": 20.0
+  },
+  "vehicles": [
+    {
+      "id": "viper_01",
+      "name": "VIPER-01 COURIER",
+      "perkLabel": "PERK: SNAP-WEAVE AGILITY",
+      "springStiffness": 330.0,
+      "nearMissWidth": 0.21,
+      "shieldCostMult": 1.0,
+      "droneRefundEnergy": 0.0,
+      "jammerPhaseSec": 0.0,
+      "jammerCostMult": 1.0,
+      "thrustDrainMult": 1.0,
+      "thrustBountyMult": 2
+    },
+    {
+      "id": "aegis_x",
+      "name": "AEGIS-X BRUISER",
+      "perkLabel": "PERK: 50% SHIELD COST + REFUND",
+      "springStiffness": 250.0,
+      "nearMissWidth": 0.19,
+      "shieldCostMult": 0.5,
+      "droneRefundEnergy": 15.0,
+      "jammerPhaseSec": 0.0,
+      "jammerCostMult": 1.0,
+      "thrustDrainMult": 1.0,
+      "thrustBountyMult": 2
+    },
+    {
+      "id": "spectre_9",
+      "name": "SPECTRE-9 PHANTOM",
+      "perkLabel": "PERK: JAMMER GHOST-PHASE",
+      "springStiffness": 310.0,
+      "nearMissWidth": 0.195,
+      "shieldCostMult": 1.0,
+      "droneRefundEnergy": 0.0,
+      "jammerPhaseSec": 0.65,
+      "jammerCostMult": 0.75,
+      "thrustDrainMult": 1.0,
+      "thrustBountyMult": 2
+    },
+    {
+      "id": "hyperion_v",
+      "name": "HYPERION-V APEX",
+      "perkLabel": "PERK: 3X THRUST BOUNTY",
+      "springStiffness": 340.0,
+      "nearMissWidth": 0.2,
+      "shieldCostMult": 0.8,
+      "droneRefundEnergy": 10.0,
+      "jammerPhaseSec": 0.3,
+      "jammerCostMult": 0.85,
+      "thrustDrainMult": 0.7,
+      "thrustBountyMult": 3
+    }
+  ],
+  "stages": [
+    {
+      "index": 1,
+      "name": "NEON SUBURBS",
+      "vehicleId": "viper_01",
+      "startKm": 0.0,
+      "railColor": "#00E5FF",
+      "skyColor": "#080D1F",
+      "baseSpeedKmh": 145.0,
+      "trafficSpawnIntervalMs": 1480,
+      "maxCarsPerWave": 1,
+      "policeChance": 0.3,
+      "droneChance": 0.0,
+      "initialScenery": "METRO_TOWERS",
+      "initialSceneryLabel": "METRO TOWERS",
+      "gates": [
+        {
+          "atKm": 1.7,
+          "type": "SPLIT_ENERGY_BOUNTY",
+          "leftLabel": "+50% ENERGY",
+          "rightLabel": "2X CREDITS",
+          "bonusCredits": 0,
+          "nextScenery": "SYNTH_VILLAS",
+          "nextSceneryLabel": "SYNTH VILLAS"
+        },
+        {
+          "atKm": 3.4,
+          "type": "PRECISION_BONUS",
+          "leftLabel": "+400 CR",
+          "rightLabel": "",
+          "bonusCredits": 400,
+          "nextScenery": "OUTER_HOOD",
+          "nextSceneryLabel": "OUTER HOOD"
+        },
+        {
+          "atKm": 5.1,
+          "type": "STAGE_SWAP",
+          "leftLabel": "STAGE 2",
+          "rightLabel": "AEGIS-X SWAP",
+          "bonusCredits": 250,
+          "nextScenery": "CARGO_DOCKS",
+          "nextSceneryLabel": "CARGO DOCKS"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "INDUSTRIAL VIADUCT",
+      "vehicleId": "aegis_x",
+      "startKm": 5.1,
+      "railColor": "#FFB703",
+      "skyColor": "#111622",
+      "baseSpeedKmh": 185.0,
+      "trafficSpawnIntervalMs": 1220,
+      "maxCarsPerWave": 2,
+      "policeChance": 0.35,
+      "droneChance": 0.28,
+      "initialScenery": "CARGO_DOCKS",
+      "initialSceneryLabel": "CARGO DOCKS",
+      "gates": [
+        {
+          "atKm": 7.2,
+          "type": "SPLIT_SHIELD_BOUNTY",
+          "leftLabel": "FULL SHIELD",
+          "rightLabel": "2X CREDITS",
+          "bonusCredits": 0,
+          "nextScenery": "PLASMA_FOUNDRY",
+          "nextSceneryLabel": "PLASMA FOUNDRY"
+        },
+        {
+          "atKm": 9.3,
+          "type": "PRECISION_STUN",
+          "leftLabel": "+500 CR + STUN",
+          "rightLabel": "",
+          "bonusCredits": 500,
+          "nextScenery": "MAGLEV_YARDS",
+          "nextSceneryLabel": "MAG-LEV YARDS"
+        },
+        {
+          "atKm": 11.4,
+          "type": "STAGE_SWAP",
+          "leftLabel": "STAGE 3",
+          "rightLabel": "SPECTRE-9 SWAP",
+          "bonusCredits": 500,
+          "nextScenery": "FINANCIAL_PLAZA",
+          "nextSceneryLabel": "FINANCIAL PLAZA"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "CORPORATE CORE",
+      "vehicleId": "spectre_9",
+      "startKm": 11.4,
+      "railColor": "#FF2A85",
+      "skyColor": "#120820",
+      "baseSpeedKmh": 230.0,
+      "trafficSpawnIntervalMs": 980,
+      "maxCarsPerWave": 2,
+      "policeChance": 0.45,
+      "droneChance": 0.45,
+      "initialScenery": "FINANCIAL_PLAZA",
+      "initialSceneryLabel": "FINANCIAL PLAZA",
+      "gates": [
+        {
+          "atKm": 14.0,
+          "type": "SPLIT_ENERGY_EMP",
+          "leftLabel": "+50% ENERGY",
+          "rightLabel": "EMP SWEEP",
+          "bonusCredits": 0,
+          "nextScenery": "HOLO_DISTRICT",
+          "nextSceneryLabel": "HOLO-DISTRICT"
+        },
+        {
+          "atKm": 16.6,
+          "type": "PRECISION_BONUS",
+          "leftLabel": "+600 CR",
+          "rightLabel": "",
+          "bonusCredits": 600,
+          "nextScenery": "CITADEL_APPROACH",
+          "nextSceneryLabel": "CITADEL APPROACH"
+        },
+        {
+          "atKm": 19.2,
+          "type": "STAGE_SWAP",
+          "leftLabel": "STAGE 4",
+          "rightLabel": "HYPERION-V SWAP",
+          "bonusCredits": 750,
+          "nextScenery": "ORBITAL_SKYWAY",
+          "nextSceneryLabel": "ORBITAL SKYWAY"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "OVERDRIVE GRID",
+      "vehicleId": "hyperion_v",
+      "startKm": 19.2,
+      "railColor": "#E0FBFC",
+      "skyColor": "#05070E",
+      "baseSpeedKmh": 275.0,
+      "trafficSpawnIntervalMs": 820,
+      "maxCarsPerWave": 2,
+      "policeChance": 0.5,
+      "droneChance": 0.55,
+      "initialScenery": "ORBITAL_SKYWAY",
+      "initialSceneryLabel": "ORBITAL SKYWAY",
+      "gates": []
+    }
+  ],
+  "endless": {
+    "firstGateKm": 22.3,
+    "gateEveryKm": 3.1,
+    "speedKmhPerKm": 8.0,
+    "splitLeftLabel": "+50% ENERGY",
+    "splitRightLabel": "2X CREDITS",
+    "bonusCredits": 800,
+    "sceneries": [
+      {
+        "id": "ORBITAL_SKYWAY",
+        "label": "ORBITAL SKYWAY"
+      },
+      {
+        "id": "DATA_TUNNEL",
+        "label": "DATA TUNNEL"
+      },
+      {
+        "id": "HYPER_CORE",
+        "label": "HYPER-CORE"
+      }
+    ]
+  },
+  "paintTrims": [
+    {
+      "name": "CYBER CYAN",
+      "swatch": "#00E5FF",
+      "glow": "#00E5FF"
+    },
+    {
+      "name": "CRIMSON PULSE",
+      "swatch": "#FF2A55",
+      "glow": "#FF2A55"
+    },
+    {
+      "name": "SOLAR GOLD",
+      "swatch": "#FFB703",
+      "glow": "#FFB703"
+    },
+    {
+      "name": "ROSE MAGENTA",
+      "swatch": "#FF5CA8",
+      "glow": "#FF5CA8"
+    },
+    {
+      "name": "STEALTH CARBON",
+      "swatch": "#475569",
+      "glow": "#E2E8F0"
+    }
+  ]
+}
